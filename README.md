@@ -12,7 +12,7 @@
 - CNAME — 既存ドメイン
 
 Haskell Labは https://tools.isikoro.dev/haskell-lab/ を参照する。
-そのソースはisikoro1/toolsのhaskell-lab/にあり、同リポジトリの既存Cloudflare連携で公開する。
+そのソースはisikoro1/toolsのhaskell-lab/にあり、同リポジトリの既存の自動公開設定で公開する。
 
 ## ゲームの更新
 
