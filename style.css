@@ -701,3 +701,17 @@ img {
         width: 100%;
     }
 }
+
+/* Text thumbnails use the existing card system and need no external assets. */
+.haskell-theme {
+    background: linear-gradient(135deg, #29253e, #443b66);
+}
+.ember-theme {
+    background: linear-gradient(135deg, #1e403d, #212b47);
+}
+.signal-theme {
+    background: linear-gradient(135deg, #2e391b, #53602b);
+}
+.echo-theme {
+    background: linear-gradient(135deg, #173b47, #172736);
+}
