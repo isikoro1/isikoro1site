@@ -1,0 +1,185 @@
+[
+  {
+    "title": "nekotower",
+    "url": "https://nekotower.isikoro.dev/",
+    "image": "./img/nekotower.png",
+    "description": "積み上がるねこを眺めながら遊べるWebアプリです。",
+    "stack": "Public",
+    "categories": [
+      "recommended",
+      "games"
+    ]
+  },
+  {
+    "title": "Matrix Rain Quiz",
+    "url": "https://matrix-rain-quiz.isikoro.dev/",
+    "image": "./img/matrix-rain-quiz.png",
+    "description": "Matrix風の表現を取り入れたクイズアプリ。カタカナを読み取り、隠された単語を当てます。",
+    "stack": "Public",
+    "categories": [
+      "recommended",
+      "games"
+    ]
+  },
+  {
+    "title": "Haskell Lab",
+    "url": "https://tools.isikoro.dev/haskell-lab/",
+    "image": null,
+    "description": "Javaとの比較、ヒントと18問でHaskellを学習。型・リスト・再帰・Maybeまで、履歴を保存して続きから再開できます。",
+    "stack": "HTML / CSS / JavaScript",
+    "categories": [
+      "apps"
+    ]
+  },
+  {
+    "title": "Para Roll World",
+    "url": "https://para-roll-world.isikoro.dev/",
+    "image": "./img/para-roll.png",
+    "description": "独自ドメインで公開しているWebアプリ。いったん完成扱いとして公開しています。",
+    "stack": "Public",
+    "categories": [
+      "apps",
+      "websites"
+    ]
+  },
+  {
+    "title": "Timebox",
+    "url": "https://isikoro1.github.io/timebox/",
+    "image": "./img/timebox.png",
+    "description": "予定や作業時間をタイムボックスとして扱うスケジュール管理アプリです。",
+    "stack": "React / TypeScript",
+    "categories": [
+      "apps"
+    ]
+  },
+  {
+    "title": "Matrix Rain Simulator",
+    "url": "https://tools.isikoro.dev/matrix-rain-simulator/",
+    "image": "./img/matrix-rain-simulator.png",
+    "description": "Matrix風のデジタルレイン表現を試すためのシミュレーター。文字や色、書き出し設定を調整できます。",
+    "stack": "Public",
+    "categories": [
+      "apps"
+    ]
+  },
+  {
+    "title": "marude-note",
+    "url": "https://isikoro1.github.io/marude-note/",
+    "image": "./img/marude-note.png",
+    "description": "ブラウザで使えるノートアプリ。書く、整理する、扱いやすく残す体験を整えながら開発中です。",
+    "stack": "Notebook App",
+    "categories": [
+      "apps"
+    ]
+  },
+  {
+    "title": "石ころノート",
+    "url": "https://isikoro1.github.io/isikoro-note/",
+    "image": null,
+    "description": "技術用語や学習内容を、階層と相互リンクで整理しているナレッジサイトです。",
+    "stack": "Astro / TypeScript",
+    "categories": [
+      "websites"
+    ]
+  },
+  {
+    "title": "EMBER ISLE — 灯りの島",
+    "url": "./games/ember-isle/",
+    "image": null,
+    "description": "ピクセル調の小さな3Dの島を探索。光る欠片を5つ集めて、中央の灯台に灯りをともそう。",
+    "stack": "HTML / CSS / JavaScript",
+    "categories": [
+      "games"
+    ]
+  },
+  {
+    "title": "SIGNAL RUSH",
+    "url": "./games/signal-rush/",
+    "image": null,
+    "description": "画面の合図に反応するワンタップゲーム。5回の平均タイムとベスト記録に挑戦。",
+    "stack": "HTML / CSS / JavaScript",
+    "categories": [
+      "games"
+    ]
+  },
+  {
+    "title": "残響迷路",
+    "url": "./games/echo-maze/",
+    "image": null,
+    "description": "壁が消える迷路を覚えて出口を探す記憶パズル。エコーで壁を一瞬だけ確認できます。",
+    "stack": "HTML / CSS / JavaScript",
+    "categories": [
+      "games"
+    ]
+  },
+  {
+    "title": "スロットシミュレーター",
+    "url": "https://isikoro-gamblegame-app.streamlit.app/#901f1464",
+    "image": "./img/Gamblegame.jpg",
+    "description": "ボタン操作で遊べるGUIアプリです。",
+    "stack": "Python / Streamlit",
+    "categories": [
+      "games"
+    ]
+  },
+  {
+    "title": "StackBall風カジュアルゲーム",
+    "url": "https://unityroom.com/games/fallingball",
+    "image": "./img/ballgame.png",
+    "description": "1ボタンで遊べるUnity製ゲームです。",
+    "stack": "Unity / C#",
+    "categories": [
+      "games"
+    ]
+  },
+  {
+    "title": "数字早押しゲームアプリ",
+    "url": "https://isikoro1.github.io/NumbersGame/",
+    "image": "./img/numbergame.jpg",
+    "description": "数字を順番に押していくブラウザゲームです。",
+    "stack": "HTML / CSS / JavaScript",
+    "categories": [
+      "games"
+    ]
+  },
+  {
+    "title": "ガイスター風ボードゲーム",
+    "url": "https://unityroom.com/games/geistertaste",
+    "image": "./img/boardgame1.jpg",
+    "description": "盤面制御とインタラクションを実装したUnity作品です。",
+    "stack": "Unity / C#",
+    "categories": [
+      "games"
+    ]
+  },
+  {
+    "title": "YouTube Shorts Hider",
+    "url": "https://github.com/isikoro1/youtube-shorts-hider",
+    "image": null,
+    "description": "公開ページですぐ使うタイプではなく、GitHubから導入するブラウザ拡張です。",
+    "stack": "GitHub",
+    "categories": [
+      "tools"
+    ]
+  },
+  {
+    "title": "hitorigotter-cli",
+    "url": "https://github.com/isikoro1/hitorigotter-cli",
+    "image": null,
+    "description": "ひとりごとをCLIから扱うためのツールです。GitHubから導入して使います。",
+    "stack": "GitHub",
+    "categories": [
+      "tools"
+    ]
+  },
+  {
+    "title": "toycamera-filter",
+    "url": "https://github.com/isikoro1/toycamera-filter",
+    "image": null,
+    "description": "トイカメラ風のフィルター処理を扱うツールです。GitHubから導入して使います。",
+    "stack": "GitHub",
+    "categories": [
+      "tools"
+    ]
+  }
+]

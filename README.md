@@ -38,3 +38,28 @@ gamesへのpushだけでは本サイトの参照コミットは変わらない�
 
 http://localhost:8000/ で一覧・カテゴリ切り替え・公開先リンクを確認する。
 ゲームは /games/echo-maze/、/games/signal-rush/、/games/ember-isle/。
+
+
+## ギャラリー版（2026-11-24）
+
+作品情報は works.json、表示処理は gallery.js、外観は gallery.css。
+新しい作品は works.json の配列に追加する。categories は games / apps /
+tools / websites。image が null の作品はタイトルイラストで表示する。
+index.html はトップの注目作品と共通枠を担当する。ビルドや依存パッケージは不要。
+
+### 比較と復元
+
+以前の画面は /classic.html。旧版の style.css は変更していない。
+変更前のコミットは 5ed00626d27e41e4459d46e54b26afaf57545a5c、
+退避ブランチは backup/before-gallery-20261124。
+
+サイトのトップを旧表示へ戻すには、最新mainで次を実行する。
+以後の別の変更を巻き戻さず、トップページだけ復元する。
+
+    git restore --source=5ed00626d27e41e4459d46e54b26afaf57545a5c -- index.html
+    git add index.html
+    git commit -m "Restore previous homepage design"
+    git push origin main
+
+GitHub Pagesの公開完了後にトップへ反映される。
+classic.htmlからはデプロイを待たず旧表示を確認できる。

@@ -1,20 +1,16 @@
 # isikoro.dev portfolio
 
-- Main listing: index.html. Cards are grouped by recommended/apps/websites/games/tools panels.
-- Appearance: style.css. Reuse the existing work-card and work-placeholder classes.
-- Haskell Lab source: isikoro1/tools, directory haskell-lab.
-- The games/ submodule points to isikoro1/games. Edit game code in that repository.
+- index.html: homepage and featured project.
+- works.json: all project metadata; add projects here, avoid duplicate entries.
+- gallery.js: rendering and category filtering, no dependencies or build step.
+- gallery.css: responsive layout, palette, reduced-motion support.
+- classic.html + style.css: preserved previous design; keep unchanged for comparison.
+- games/ is the isikoro1/games submodule. Edit games in their source repository.
+- Haskell Lab source is isikoro1/tools/haskell-lab.
 
-## Publish
+## Validate and publish
 
-GitHub Pages builds main. CNAME holds the existing domain.
-After updating games, move the submodule pointer to the tested commit in that
-repository, commit the pointer here, and verify the public game URL.
-Do not copy game HTML into this repository or point public cards at owner-only Sites.
-
-    git submodule update --init --recursive
-    git -C games fetch origin main
-    git -C games checkout <tested-commit-sha>
-    git add games
-
-Keep unrelated cards and the existing publication setup intact.
+Run node --check gallery.js and validate works.json with python3 -m json.tool.
+Check category buttons, thumbnails, keyboard focus, and responsive layouts.
+GitHub Pages deploys main. Preserve CNAME and the games submodule pointer.
+See README.md for rollback; do not reset or force-push main.
