@@ -511,3 +511,35 @@ footer span {
 
 }
 
+
+/* Archive status belongs to works.json; categories remain intact for later reuse. */
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.archive-badge {
+  border: 1px solid #65706a;
+  color: #c7cfc8;
+  border-radius: 4px;
+  padding: 1px 7px;
+  letter-spacing: 0;
+}
+.archive-note {
+  color: var(--muted);
+  font-size: 1rem;
+  margin: 0 0 28px;
+}
+.archive-reason {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 12px;
+}
+.archive-reason strong {
+  color: #d7dfd6;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.archive-reason p {
+  margin-top: 6px;
+}

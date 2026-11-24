@@ -2,6 +2,7 @@
 
 - index.html: homepage and featured project.
 - works.json: all project metadata; add projects here, avoid duplicate entries.
+- status: archived + archiveReason hides a project from regular listings; it appears only in the 没案 filter (#archive). Keep its URL and categories.
 - gallery.js: rendering and category filtering, no dependencies or build step.
 - gallery.css: responsive layout, palette, reduced-motion support.
 - classic.html + style.css: preserved previous design; keep unchanged for comparison.

@@ -6,8 +6,8 @@
   <meta name="description" content="個人開発したアプリ・ゲーム・ツールの一覧。">
   <meta name="theme-color" content="#101615">
   <title>isikoro.dev | アプリ・ゲーム一覧</title>
-  <link rel="stylesheet" href="gallery.css">
-  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="gallery.css?v=20261124-archive-1">
+  <script src="gallery.js?v=20261124-archive-1" defer></script>
 </head>
 <body>
   <header class="header wrap">
@@ -24,7 +24,8 @@
     </section>
     <section class="collection wrap" id="works" aria-labelledby="works-title">
       <div class="section-head"><div><h2 id="works-title">作品一覧</h2></div><span class="count" id="count" aria-live="polite"></span></div>
-      <div class="filters" role="group" aria-label="作品を絞り込む"><button data-filter="all" aria-pressed="true">すべて</button><button data-filter="games" aria-pressed="false">ゲーム</button><button data-filter="apps" aria-pressed="false">アプリ</button><button data-filter="tools" aria-pressed="false">ツール</button><button data-filter="websites" aria-pressed="false">Webサイト</button></div>
+      <div class="filters" role="group" aria-label="作品を絞り込む"><button data-filter="all" aria-pressed="true">公開作品</button><button data-filter="games" aria-pressed="false">ゲーム</button><button data-filter="apps" aria-pressed="false">アプリ</button><button data-filter="tools" aria-pressed="false">ツール</button><button data-filter="websites" aria-pressed="false">Webサイト</button><button data-filter="archive" aria-pressed="false">没案</button></div>
+      <p id="archive-note" class="archive-note" hidden>公開一覧から外した試作・過去作品です。没にした理由と制作記録を残しています。</p>
       <div class="grid" id="grid"></div><p id="load-error" hidden>作品を読み込めませんでした。<a href="classic.html">以前の一覧を開く</a></p>
       <noscript><p>作品一覧は<a href="classic.html">以前の表示</a>からご覧いただけます。</p></noscript>
     </section>

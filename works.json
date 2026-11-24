@@ -50,7 +50,9 @@
     "stack": "React / TypeScript",
     "categories": [
       "apps"
-    ]
+    ],
+    "status": "archived",
+    "archiveReason": "公開作品として紹介する内容ではないと判断したため。制作記録として残しています。"
   },
   {
     "title": "Matrix Rain Simulator",
@@ -66,11 +68,13 @@
     "title": "marude-note",
     "url": "https://isikoro1.github.io/marude-note/",
     "image": "./img/marude-note.png",
-    "description": "ブラウザで使えるノートアプリ。書く、整理する、扱いやすく残す体験を整えながら開発中です。",
+    "description": "ブラウザで使うノートアプリの試作。書く・整理する機能を試しています。",
     "stack": "Notebook App",
     "categories": [
       "apps"
-    ]
+    ],
+    "status": "archived",
+    "archiveReason": "公開作品として紹介する内容ではないと判断したため。ノートアプリの試作として残しています。"
   },
   {
     "title": "石ころノート",
@@ -90,7 +94,9 @@
     "stack": "HTML / CSS / JavaScript",
     "categories": [
       "games"
-    ]
+    ],
+    "status": "archived",
+    "archiveReason": "ピクセル調の3D表現を試すための試作で、公開作品としての紹介対象から外しました。"
   },
   {
     "title": "SIGNAL RUSH",
@@ -100,7 +106,9 @@
     "stack": "HTML / CSS / JavaScript",
     "categories": [
       "games"
-    ]
+    ],
+    "status": "archived",
+    "archiveReason": "反応速度ゲームの試作で、公開作品としての紹介対象から外しました。"
   },
   {
     "title": "残響迷路",
@@ -150,7 +158,9 @@
     "stack": "Unity / C#",
     "categories": [
       "games"
-    ]
+    ],
+    "status": "archived",
+    "archiveReason": "過去に制作した作品で、現在の公開作品として紹介する対象から外しました。"
   },
   {
     "title": "YouTube Shorts Hider",

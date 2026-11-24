@@ -63,3 +63,12 @@ index.html はトップの注目作品と共通枠を担当する。ビルドや
 
 GitHub Pagesの公開完了後にトップへ反映される。
 classic.htmlからはデプロイを待たず旧表示を確認できる。
+
+
+## 没案の管理
+
+公開一覧から外す作品にはworks.jsonで`"status": "archived"`と`archiveReason`を設定する。
+通常の「公開作品」・各カテゴリには表示せず、「没案」フィルターだけに表示する。
+直接URLは https://isikoro.dev/#archive 。理由はカードに表示し、アプリ本体や公開URLは削除しない。
+公開一覧へ戻す場合はstatusとarchiveReasonを外す。カテゴリは元のまま保持する。
+classic.htmlはデザイン変更前の比較用スナップショットのため、現在の掲載状態とは異なる。
