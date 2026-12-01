@@ -1,5 +1,16 @@
 [
   {
+    "title": "赤と青",
+    "url": "https://red-and-blue.isikoro.dev/",
+    "image": "./img/red-and-blue.svg",
+    "description": "赤と青のボタンを選ぶデスゲームに着想を得た心理戦ゲーム。非同期オンライン投票とキャンペーンモードを搭載。",
+    "stack": "JavaScript / Cloudflare Workers / D1",
+    "categories": [
+      "recommended",
+      "games"
+    ]
+  },
+  {
     "title": "nekotower",
     "url": "https://nekotower.isikoro.dev/",
     "image": "./img/nekotower.png",

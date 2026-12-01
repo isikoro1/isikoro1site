@@ -54,7 +54,7 @@ function card(work) {
 }
 async function start() {
   try {
-    const response = await fetch('works.json?v=20261124-archive-1');
+    const response = await fetch('works.json?v=20261201-rb-1');
     if (!response.ok) throw new Error('Unable to load projects');
     const works = await response.json();
     function render(filter) {

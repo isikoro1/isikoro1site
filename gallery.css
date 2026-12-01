@@ -543,3 +543,12 @@ footer span {
 .archive-reason p {
   margin-top: 6px;
 }
+
+.featured-rb{background:#151d29;color:#e8ecf2; border:1px solid #344153}
+.featured-rb .feature-copy h2{letter-spacing:.05em;font-family:serif}
+.featured-rb .feature-copy h2 b:first-child{color:#f26870}.featured-rb .feature-copy h2 b:last-child{color:#679dff}
+.featured-rb .feature-art{background:#080e17;padding:0;min-height:240px}
+.featured-rb .feature-art img{width:100%;height:100%;max-height:none;object-fit:cover;transform:none;border-radius:0;box-shadow:none}
+.featured-rb .feature-art:hover img{transform:scale(1.025)}
+.featured-rb .pill{background:#e8ecf2;color:#151d29}.featured-rb .play{background:#e8ecf2;color:#151d29}
+@media(max-width:700px){.featured-rb .feature-art img{aspect-ratio:16/9;height:auto}.featured-rb .feature-copy{min-height:0}}
