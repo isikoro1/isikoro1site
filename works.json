@@ -194,11 +194,11 @@
     ]
   },
   {
-    "title": "toycamera-filter",
-    "url": "https://github.com/isikoro1/toycamera-filter",
+    "title": "Analog Camera Lab",
+    "url": "https://isikoro1.github.io/toycamera-filter/",
     "image": null,
-    "description": "トイカメラ風のフィルター処理を扱うツールです。GitHubから導入して使います。",
-    "stack": "GitHub",
+    "description": "画像や動画をトイカメラ・インスタントカメラ・ガラケー風に加工できるブラウザツール。ファイルはサーバーに送信されません。",
+    "stack": "HTML / CSS / JavaScript",
     "categories": [
       "tools"
     ]
