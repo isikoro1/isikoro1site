@@ -98,4 +98,6 @@ footer{display:flex;align-items:center;justify-content:space-between;margin:25px
 <script>
 (()=>{const mascot=document.getElementById('mascot'),bubble=document.getElementById('bubble'),messages=['いらっしゃい！','ぼく、いしころ。','今日は何して遊ぶ？','ころころ〜','もう一回？','ハイスコア、出せるかな？','のんびりしていってね！'];let n=0;mascot.addEventListener('click',()=>{n=(n+1)%messages.length;bubble.textContent=messages[n];mascot.classList.remove('boop');void mascot.offsetWidth;mascot.classList.add('boop')});mascot.querySelector('.rock').addEventListener('animationend',()=>mascot.classList.remove('boop'));const games=[...document.querySelectorAll('.game')];document.getElementById('random').addEventListener('click',()=>{location.href=games[Math.floor(Math.random()*games.length)].href})})();
 </script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f29c1f19e1754ce2b0a2ef38978a438d"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
