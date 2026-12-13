@@ -1,5 +1,15 @@
 [
   {
+    "title": "効果音シミュレーター",
+    "url": "https://tools.isikoro.dev/sound-simulator/",
+    "image": "",
+    "description": "銃撃音と廃墟の環境音を試聴しながら調整し、ステレオWAVで保存できます。",
+    "stack": "JavaScript / Web Audio API",
+    "categories": [
+      "tools"
+    ]
+  },
+  {
     "title": "赤と青",
     "url": "https://red-and-blue.isikoro.dev/",
     "image": "./img/red-and-blue.svg",
