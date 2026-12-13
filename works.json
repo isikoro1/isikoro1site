@@ -3,7 +3,7 @@
     "title": "銃撃音シミュレーター",
     "url": "https://tools.isikoro.dev/sound-simulator/",
     "image": "./img/sound-simulator.svg",
-    "description": "6種類の銃撃音を12項目で調整。排莢音・スライド音・弾確認音も合成してWAV保存できます。",
+    "description": "銃撃音30種とスライド音18種を聴き比べ。排莢音・弾確認音も調整してWAV保存できます。",
     "stack": "JavaScript / Web Audio API",
     "categories": [
       "tools"
@@ -13,7 +13,7 @@
     "title": "空間音シミュレーター",
     "url": "https://tools.isikoro.dev/space-simulator/",
     "image": "./img/space-simulator.svg",
-    "description": "地下通路・廃工場・吹き抜けの環境音を、風や水滴、残響を重ねて12秒のループに。",
+    "description": "廃屋・水辺・異変の18種類から選んで聴き比べ、風や水滴、残響を調整して12秒のループに。",
     "stack": "JavaScript / Web Audio API",
     "categories": [
       "tools"
