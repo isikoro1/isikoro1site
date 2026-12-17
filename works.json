@@ -1,5 +1,15 @@
 [
   {
+    "title": "Dot右下マイク",
+    "url": "https://github.com/isikoro1/tools/tree/main/dot-floating-mic",
+    "image": null,
+    "description": "ChatGPTのDotに録音・自動送信用のマイクボタンを追加するChrome拡張（テスト版）。GitHubにダウンロードと導入手順があります。",
+    "stack": "Chrome拡張 / JavaScript",
+    "categories": [
+      "tools"
+    ]
+  },
+  {
     "title": "銃撃音シミュレーター",
     "url": "https://tools.isikoro.dev/sound-simulator/",
     "image": "./img/sound-simulator.svg",
